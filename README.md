@@ -1,3 +1,5 @@
+[DeepL Translation of dalgona039/fog-detection-semg]
+
 # 🧠 FOG Detection using Multimodal Biosignals (sEMG, EEG, IMU)
 
 > **파킨슨병 환자의 보행 동결(FOG) 탐지를 위한 하이브리드 딥러닝 및 개인화 모델 연구 프로젝트**
